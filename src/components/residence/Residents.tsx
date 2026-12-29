@@ -94,7 +94,7 @@ export default function Residents() {
   }
 
   return (
-    <section className="mx-auto w-full max-w-5xl space-y-6">
+    <section className="mx-auto w-full max-w-3xl space-y-6">
       <div>
         <h1 className="text-2xl font-bold text-gray-900">
           Residents
