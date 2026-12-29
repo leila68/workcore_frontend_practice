@@ -7,7 +7,7 @@ const navigationItems = [
     { name: "Home", href: "/" },
     { name: "Maintenance Requests", href: "/maintenance" },
     { name: "Residents", href: "/residents" },
-    { name: "Approvals", href: "/approvals" },
+    { name: "AI Chat", href: "/chat" },
 ];
 
 export default function Sidebar() {
