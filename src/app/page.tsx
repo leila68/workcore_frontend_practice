@@ -1,11 +1,13 @@
-import MaintenanceRequests from "@/components/MaintenanceRequests";
-
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-10 sm:px-8">
-      <div className="mx-auto flex w-full max-w-5xl justify-center">
-        <MaintenanceRequests />
-      </div>
-    </main>
+    <div>
+      <h1 className="text-3xl font-bold text-gray-900">
+        Welcome to Frontend Practice
+      </h1>
+
+      <p className="mt-3 text-gray-600">
+        Select a page from the sidebar to get started.
+      </p>
+    </div>
   );
 }
